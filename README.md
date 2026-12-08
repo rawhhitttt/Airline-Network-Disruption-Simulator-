@@ -111,6 +111,4 @@ src,dest,dist,cost
 - [ ] Print the actual route (airport codes along the path), not just the totals.
 - [ ] Add unit tests and a CMake build.
 
-## License
 
-Add a license of your choice (MIT is a common default for learning projects).
